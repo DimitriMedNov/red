@@ -1,0 +1,56 @@
+/* Red. Colores elegidos para pasar 4.5:1 sobre el fondo oscuro del menú. */
+
+/* Barra de arriba */
+.rd-barra-texto { font-weight: bold; padding-left: 4px; font-feature-settings: "tnum"; }
+.rd-bueno { color: #4ed17a; }
+.rd-regular { color: #fabf40; }
+.rd-malo { color: #f86b66; }
+
+/* Menú */
+.rd-menu { padding: 0; }
+.rd-item { padding: 0; spacing: 0; }
+.rd-item:hover, .rd-item:active { background-color: transparent; }
+.rd-fondo {
+  width: 360px; padding: 16px 14px 12px 14px; border-radius: 16px; spacing: 10px;
+  background-gradient-direction: vertical; background-gradient-start: #12223a; background-gradient-end: #1b2f4d;
+  color: #ffffff;
+}
+.rd-centro { padding: 28px 20px; spacing: 10px; }
+
+/* Encabezado */
+.rd-encabezado { spacing: 12px; padding-bottom: 2px; }
+.rd-red { font-size: 1.35em; font-weight: 600; color: #ffffff; }
+.rd-sub { font-size: 0.85em; color: #d3dceb; }
+.rd-nivel-3 { color: #4ed17a; }
+.rd-nivel-2 { color: #8fdc6a; }
+.rd-nivel-1 { color: #fabf40; }
+.rd-nivel-0 { color: #f86b66; }
+.rd-icono-grande { color: #d3dceb; }
+
+/* Tarjetas */
+.rd-tarjeta { background-color: rgba(0, 0, 0, 0.25); border-radius: 14px; padding: 10px 12px; spacing: 8px; }
+.rd-tarjeta-titulo { font-size: 0.72em; font-weight: bold; color: #c9d4e6; }
+.rd-fila { spacing: 8px; }
+.rd-dato { spacing: 2px; }
+.rd-dato-nombre { font-size: 0.78em; color: #c9d4e6; }
+.rd-dato-valor { font-size: 1.15em; font-weight: 600; color: #ffffff; font-feature-settings: "tnum"; }
+.rd-azul { color: #7fb4ff; }
+.rd-nota { font-size: 0.8em; color: #c9d4e6; }
+.rd-aviso { color: #fabf40; }
+.rd-grafica { margin-top: 2px; }
+
+/* Botones: 44 px de alto como mínimo para que se puedan tocar con el dedo */
+.rd-botones { spacing: 8px; padding-top: 2px; }
+.rd-boton {
+  min-height: 44px; border-radius: 12px; padding: 0 12px;
+  background-color: rgba(255, 255, 255, 0.10); color: #ffffff;
+}
+.rd-boton:hover { background-color: rgba(255, 255, 255, 0.18); }
+.rd-boton:focus { box-shadow: inset 0 0 0 2px #7fb4ff; }
+.rd-boton:insensitive { color: #c9d4e6; }
+.rd-boton-principal { background-color: #2f6fd1; }
+.rd-boton-principal:hover { background-color: #3a7ce0; }
+.rd-boton-caja { spacing: 6px; }
+
+/* Esqueleto mientras carga */
+.rd-hueso { background-color: rgba(255, 255, 255, 0.12); border-radius: 6px; }

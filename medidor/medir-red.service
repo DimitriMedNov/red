@@ -1,0 +1,7 @@
+[Unit]
+Description=Medir el wifi (señal, retraso y velocidad)
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/medir-red

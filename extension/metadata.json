@@ -1,0 +1,7 @@
+{
+  "uuid": "red@dimitrimednov.github.io",
+  "name": "Red",
+  "description": "Tu wifi en la barra de arriba: señal con color y retraso a internet en vivo. Al hacer clic: red, banda, canal, gráfica de los últimos 5 minutos y registro de velocidad de cada hora (bajada y subida) para saber si el límite es tu wifi o tu plan de internet. Avisa cuando te cambias solo de red.",
+  "shell-version": ["48", "49", "50", "51"],
+  "url": "https://github.com/DimitriMedNov/red"
+}
