@@ -6,6 +6,7 @@ import Gio from 'gi://Gio';
 import GLib from 'gi://GLib';
 import Clutter from 'gi://Clutter';
 import GObject from 'gi://GObject';
+import Pango from 'gi://Pango';
 import St from 'gi://St';
 
 import {Extension} from 'resource:///org/gnome/shell/extensions/extension.js';
@@ -37,6 +38,8 @@ class Indicador extends PanelMenu.Button {
         const barra = new St.BoxLayout({style_class: 'panel-status-menu-box'});
         this._icono = new St.Icon({icon_name: 'network-wireless-acquiring-symbolic', style_class: 'system-status-icon'});
         this._texto = new St.Label({text: '…', style_class: 'rd-barra-texto', y_align: Clutter.ActorAlign.CENTER});
+        // Sin recorte: si la barra se llena, GNOME encoge las etiquetas a su mínimo y el número desaparecía.
+        this._texto.clutter_text.ellipsize = Pango.EllipsizeMode.NONE;
         barra.add_child(this._icono);
         barra.add_child(this._texto);
         this.add_child(barra);

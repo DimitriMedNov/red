@@ -3,6 +3,8 @@
 Tu wifi en la barra de arriba de GNOME: ícono de señal y **retraso a internet en vivo** con color
 (verde < 50 ms, ámbar < 100 ms, rojo más lento o sin internet).
 
+<img src="capturas/barra.png" alt="Red en la barra: ícono de wifi y 26 ms en verde" width="200" height="68">
+
 Al hacer clic:
 
 - **La conexión:** red, banda (2.4 / 5 GHz), canal, señal en dBm y qué tan buena es.
@@ -10,6 +12,10 @@ Al hacer clic:
 - **Velocidad:** registro de cada hora (bajada y subida) con barras, promedio, mínimo y máximo.
   Botones para **medir ahora** y **abrir el registro**.
 - **Aviso** cuando la laptop se cambia sola a otra red.
+
+<img src="capturas/menu.png" alt="Menú de Red: conexión, retraso en vivo y registro de velocidad" width="390" height="485">
+
+<sub>Capturas con una red y datos de ejemplo.</sub>
 
 ## Para qué sirve el registro
 
